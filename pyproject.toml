@@ -1,0 +1,32 @@
+[project]
+name = "filmscan"
+version = "0.1.0"
+description = "スマホ撮影フィルムの一コマ切り出し・台形歪み補正・ネガポジ反転を自動化するデスクトップアプリ"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyside6>=6.7",
+    "opencv-python>=4.10",
+    "numpy>=1.26",
+    "pillow>=10.4",
+    "pillow-heif>=0.18",
+]
+
+[project.scripts]
+filmscan = "filmscan.main:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-qt>=4.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/filmscan"]
+
+[tool.pytest.ini_options]
+qt_api = "pyside6"
