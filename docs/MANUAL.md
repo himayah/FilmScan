@@ -68,10 +68,10 @@ uv --version
 
 ## 3. リポジトリの取得
 
-作業したいフォルダ(例: `C:\work`)で、PowerShellまたはコマンドプロンプトを開き、以下を実行します。`<リポジトリURL>` は実際のGitHubリポジトリのURLに置き換えてください。
+作業したいフォルダ(例: `C:\work`)で、PowerShellまたはコマンドプロンプトを開き、以下を実行します。
 
 ```powershell
-git clone <リポジトリURL> FilmScan
+git clone https://github.com/himayah/FilmScan.git
 cd FilmScan
 ```
 

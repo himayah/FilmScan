@@ -25,7 +25,7 @@ flowchart LR
 ## クイックスタート
 
 ```powershell
-git clone <リポジトリURL> FilmScan
+git clone https://github.com/himayah/FilmScan.git
 cd FilmScan
 .\run_filmscan.bat
 ```
